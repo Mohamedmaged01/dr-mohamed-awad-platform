@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/xampp/php/php.exe -v)",
+      "Bash(laravel --version)",
+      "Bash(C:/xampp/php/php.exe -m)",
+      "Bash(powershell -NoProfile -Command 'Get-Service | Where-Object { $_.Name -like '\\\\''*postgres*'\\\\'' -or $_.DisplayName -like '\\\\''*postgre*'\\\\'' } | Select-Object Name,Status,DisplayName | Format-Table -AutoSize')",
+      "Bash(export PGPASSWORD=openpgpwd)",
+      "Bash('C:/Program Files/Odoo 17.0.20260528/PostgreSQL/bin/psql.exe' -U openpg -h 127.0.0.1 -p 5432 -d postgres -tAc 'SELECT version\\(\\);')",
+      "Bash(C:/xampp/php/php.exe artisan *)"
+    ],
+    "additionalDirectories": [
+      "h:\\Dr. Mohammed\\dr-awad-platform-laravel"
+    ]
+  }
+}
